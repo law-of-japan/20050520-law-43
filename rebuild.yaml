@@ -1,0 +1,75 @@
+schemaVersion: loj-rebuild/v1alpha1
+record:
+  id: 20050520-law-43
+legacy:
+  repository: https://github.com/law-of-japan/20050520-law-43
+  frozenAt: fa854d17a5a4a18ca8e177a84051e229f9acae9f
+sourceChecks:
+- source: src-kanpo-20050520
+  glyphPreservation: preserved
+  evidence:
+  - source: src-kanpo-20050520
+    locator: 5頁
+  note: 内閣府の官報サイトの頁PDF（5頁）を閲覧。本法の全文がある。文字のコピーが許可されたPDFで、本文はAdobe-Japan1のCID。AdobeのCMap（UniJIS-UTF16-H）でCIDを文字に直して照合した。縦組み用の字形（CID 7923「っ」、7891「ー」）は対応する字と読んだ。項番号はCID 781〜788（全角の数字）。フォントは埋め込まれていない。
+mappings:
+- commit: c52158d948b20b9dee0998a941b4b38b4ca8dab8
+  revisions: []
+  verification:
+    state: confirmed
+    reason: リポジトリ作成時のcommitで、README.mdだけを含み本文を含まない
+- commit: fa854d17a5a4a18ca8e177a84051e229f9acae9f
+  revisions:
+  - a1qm0yye
+  verification:
+    state: unverified
+    reason: 旧masterの先端（凍結点）。制定時の本文を記入したcommit。原典と旧本文の全文・全字体の完全照合は未了
+pending: []
+differences:
+- revision: a1qm0yye
+  class: structure
+  node: 20050520-law-43/main
+  note: 旧本文は本則の前に題名「国民の祝日に関する法律の一部を改正する法律」の見出しを置いている。題名は版パッケージのlaw.yamlに書き、本文に見出しとして置かない
+  legacy:
+    commit: fa854d17a5a4a18ca8e177a84051e229f9acae9f
+    path: article.md
+  evidence:
+  - source: src-kanpo-20050520
+    locator: 5頁 題名
+  verification:
+    state: confirmed
+- revision: a1qm0yye
+  class: structure
+  node: 20050520-law-43/main/paragraph/1
+  note: 旧本文は被改正法の名称に祝日法のリポジトリへのリンクを付けている。原典にないリンクは版に入れない
+  legacy:
+    commit: fa854d17a5a4a18ca8e177a84051e229f9acae9f
+    path: article.md
+  evidence:
+  - source: src-kanpo-20050520
+    locator: 5頁
+  verification:
+    state: confirmed
+- revision: a1qm0yye
+  class: structure
+  node: 20050520-law-43/main/paragraph/1/amendment/1
+  note: 旧本文は改める・加える表の行を、改正内容として区別せず、名称・日付・趣旨を全角空白で区切った箇条書きの一行で書いている（改正規定2件とも）
+  legacy:
+    commit: fa854d17a5a4a18ca8e177a84051e229f9acae9f
+    path: article.md
+  evidence:
+  - source: src-kanpo-20050520
+    locator: 5頁
+  verification:
+    state: confirmed
+- revision: a1qm0yye
+  class: structure
+  node: 20050520-law-43/supplement/original
+  note: 旧本文は附則の前に題名の見出しを置き、附則の見出しを「附　則（平成一七年五月二〇日法律第四十三号）」として法令番号を加えている。原典の見出しは「附　則」だけ
+  legacy:
+    commit: fa854d17a5a4a18ca8e177a84051e229f9acae9f
+    path: supplementary_provision.md
+  evidence:
+  - source: src-kanpo-20050520
+    locator: 5頁 附則
+  verification:
+    state: confirmed
